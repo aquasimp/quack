@@ -173,7 +173,7 @@ export default function CommunicatePage() {
           </div>
           <div className="flex items-center gap-2">
             <div className="e2e-badge">
-              <Shield size={10} /> E2E Encrypted
+              <Shield size={10} /> Demo conversation
             </div>
             <button className="btn-icon w-8 h-8" title="Pinned">
               <Pin size={14} />
@@ -222,7 +222,7 @@ export default function CommunicatePage() {
               type="text"
               value={messageInput}
               onChange={e => setMessageInput(e.target.value)}
-              placeholder="Type an encrypted message..."
+              placeholder="Type a demo message..."
               className="input flex-1 py-2.5 text-sm"
               onKeyDown={e => e.key === 'Enter' && setMessageInput('')}
             />
@@ -234,7 +234,7 @@ export default function CommunicatePage() {
             </button>
           </div>
           <p className="text-[10px] text-gray-600 mt-1.5 flex items-center gap-1">
-            <Shield size={10} /> Messages are end-to-end encrypted. Only group members can read them.
+            <Shield size={10} /> This screen uses sample conversations. Messages entered here are not delivered.
           </p>
         </div>
       </motion.div>
@@ -259,9 +259,9 @@ export default function CommunicatePage() {
           </div>
 
           <div className="p-3 rounded-xl" style={{ background: 'var(--surface)' }}>
-            <p className="text-xs text-gray-400 mb-1">Encryption</p>
+            <p className="text-xs text-gray-400 mb-1">Conversation source</p>
             <div className="e2e-badge mt-1">
-              <Shield size={10} /> AES-256-GCM
+              <Shield size={10} /> Sample data
             </div>
           </div>
         </div>
