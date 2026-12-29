@@ -18,8 +18,8 @@ const GA_TRACKING_ID = process.env.NEXT_PUBLIC_GA_ID || "";
 
 export const metadata: Metadata = {
   title: "Qwack — AI Campus Communication & Career Intelligence",
-  description: "Unified digital ecosystem for structured campus communication, collaborative learning, and AI-driven career intelligence with end-to-end encryption.",
-  keywords: ["campus", "communication", "AI", "career", "placement", "E2E encryption", "college"],
+  description: "A campus placement prototype with sample group conversations, resume reviews and candidate search.",
+  keywords: ["campus", "communication", "AI", "career", "placement", "college"],
   openGraph: {
     title: "Qwack — AI-Powered Campus Platform",
     description: "Secure campus communication, AI career intelligence, and real-time collaboration.",

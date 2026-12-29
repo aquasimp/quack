@@ -32,12 +32,15 @@ const demoStudents: StudentProfile[] = [
 export default function RecruiterPage() {
   const [query, setQuery] = useState('');
   const [searched, setSearched] = useState(false);
+  const [showingExample, setShowingExample] = useState(false);
   const [results, setResults] = useState<StudentProfile[]>([]);
   const [loading, setLoading] = useState(false);
 
   const handleSearch = async () => {
     setLoading(true);
     setSearched(true);
+    setShowingExample(false);
+    setResults([]);
 
     // Try AI-powered search, fall back to demo filtering
     try {
@@ -48,7 +51,7 @@ export default function RecruiterPage() {
       });
       if (res.ok) {
         const data = await res.json();
-        if (data.profiles?.length) {
+        if (Array.isArray(data.profiles)) {
           setResults(data.profiles);
           setLoading(false);
           return;
@@ -58,6 +61,7 @@ export default function RecruiterPage() {
       // Fall back to demo
     }
 
+    setShowingExample(true);
     // Demo filtering
     const q = query.toLowerCase();
     const filtered = demoStudents.filter(s => {
@@ -77,7 +81,7 @@ export default function RecruiterPage() {
       return true;
     });
 
-    setResults(filtered.length > 0 ? filtered : demoStudents);
+    setResults(filtered);
     setLoading(false);
   };
 
@@ -132,6 +136,11 @@ export default function RecruiterPage() {
         </div>
       </motion.div>
 
+      {showingExample && (
+        <p role="status" className="mb-4 text-amber-300">
+          Search service unavailable. Showing matches from fictional sample profiles.
+        </p>
+      )}
       {/* Results */}
       {searched && (
         <div className="space-y-4">

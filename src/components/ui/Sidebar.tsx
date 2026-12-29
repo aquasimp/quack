@@ -67,12 +67,12 @@ export default function Sidebar() {
         })}
       </nav>
 
-      {/* E2E Badge */}
+      {/* Demo badge */}
       {!collapsed && (
         <div className="px-4 py-2">
           <div className="e2e-badge justify-center w-full">
             <Shield size={12} />
-            E2E Encrypted
+            Demo workspace
           </div>
         </div>
       )}

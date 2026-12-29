@@ -15,7 +15,7 @@ export default function DashboardPage() {
     { label: 'Active Groups', value: '12', icon: MessageSquare, color: 'var(--accent-primary)', bg: 'rgba(56, 189, 248, 0.1)' },
     { label: 'Community Members', value: '847', icon: Users, color: 'var(--accent-secondary)', bg: 'rgba(129, 140, 248, 0.1)' },
     { label: 'AI Analyses', value: '156', icon: Brain, color: 'var(--accent-success)', bg: 'rgba(52, 211, 153, 0.1)' },
-    { label: 'Encrypted Messages', value: '3.2K', icon: Shield, color: 'var(--accent-warning)', bg: 'rgba(251, 191, 36, 0.1)' },
+    { label: 'Sample Messages', value: '3.2K', icon: Shield, color: 'var(--accent-warning)', bg: 'rgba(251, 191, 36, 0.1)' },
   ];
 
   const quickActions = user?.role === 'student' ? [
@@ -52,7 +52,7 @@ export default function DashboardPage() {
           <p className="text-gray-400 mt-1">Here&apos;s what&apos;s happening on your campus today.</p>
         </div>
         <div className="e2e-badge">
-          <Shield size={12} /> All communications E2E encrypted
+          <Shield size={12} /> Demo dashboard · sample data
         </div>
       </motion.div>
 

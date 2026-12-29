@@ -10,7 +10,8 @@ test.describe('Qwack Web Application E2E Flows', () => {
     // Verify key feature sections
     await expect(page.locator('text=Folder-Based Communication')).toBeVisible();
     await expect(page.locator('text=AI Career Intelligence')).toBeVisible();
-    await expect(page.locator('text=End-to-End Encryption')).toBeVisible();
+    await expect(page.getByText('Sample Conversations', { exact: true })).toBeVisible();
+    await expect(page.locator('body')).not.toContainText(/end-to-end encrypt|E2E encrypt/i);
 
     // Verify navigation CTA links
     const getStartedLink = page.getByRole('link', { name: /get started/i }).first();

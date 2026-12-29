@@ -116,7 +116,7 @@ export default function LoginPage() {
 
         <div className="mt-4 flex justify-center">
           <div className="e2e-badge">
-            <Lock size={10} /> Secured with E2E Encryption
+            <Lock size={10} /> Demo workspace · use fictional details
           </div>
         </div>
       </motion.div>

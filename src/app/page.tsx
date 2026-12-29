@@ -12,51 +12,51 @@ const features = [
   {
     icon: FolderTree,
     title: 'Folder-Based Communication',
-    description: 'Hierarchical organization of groups into thematic folders — Academics, Placements, Sports, and more. Broadcast to all groups in a folder with one click.',
+    description: 'Browse sample groups by topic, from academics to placements and sports.',
     color: 'var(--accent-primary)',
     bg: 'rgba(56, 189, 248, 0.1)',
   },
   {
     icon: Shield,
-    title: 'End-to-End Encryption',
-    description: 'Every message is encrypted client-side using ECDH + AES-GCM before it leaves your device. Even the server cannot read your messages.',
+    title: 'Sample Conversations',
+    description: 'Browse example conversations to see how a department could organize messages. Use fictional details only.',
     color: 'var(--accent-success)',
     bg: 'rgba(52, 211, 153, 0.1)',
   },
   {
     icon: Brain,
     title: 'AI Career Intelligence',
-    description: 'Upload your resume for AI-powered readiness scoring, skill gap analysis, and personalized career roadmaps powered by Google Gemini.',
+    description: 'Try the resume review with fictional text. When the service is unavailable, the screen shows a labeled example.',
     color: 'var(--accent-secondary)',
     bg: 'rgba(129, 140, 248, 0.1)',
   },
   {
     icon: Users,
     title: 'Digital Career Portfolio',
-    description: 'Maintain a structured profile with CGPA, skills, projects, certifications. Recruiters can browse and filter candidates directly.',
+    description: 'See how grades, skills, projects and certificates fit together in a sample student profile.',
     color: 'var(--accent-tertiary)',
     bg: 'rgba(167, 139, 250, 0.1)',
   },
   {
     icon: Zap,
-    title: 'Real-Time Collaboration',
-    description: 'Socket-based instant messaging within communities. Get live announcements, collaborate on projects, and never miss an update.',
+    title: 'Group Workspace',
+    description: 'Explore sample groups and announcements. The messaging screen uses local examples.',
     color: 'var(--accent-warning)',
     bg: 'rgba(251, 191, 36, 0.1)',
   },
   {
     icon: BarChart3,
     title: 'TPO Analytics Dashboard',
-    description: 'Placement officers get insights into skill distributions, CGPA trends, and can run AI-powered natural language candidate searches.',
+    description: 'Inspect sample placement trends and skill distributions from the placement office dashboard.',
     color: 'var(--accent-danger)',
     bg: 'rgba(248, 113, 113, 0.1)',
   },
 ];
 
 const stats = [
-  { value: '256-bit', label: 'AES-GCM Encryption' },
+  { value: 'Demo', label: 'Sample profiles' },
   { value: 'AI', label: 'Career Intelligence' },
-  { value: 'Real-time', label: 'Messaging' },
+  { value: 'Preview', label: 'Messaging' },
   { value: '4 Roles', label: 'Student · Faculty · TPO · Recruiter' },
 ];
 
@@ -92,7 +92,7 @@ export default function LandingPage() {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8"
             style={{ background: 'var(--surface)', border: '1px solid var(--border)' }}>
             <Lock size={14} className="text-green-400" />
-            <span className="text-sm text-gray-300">End-to-End Encrypted Platform</span>
+            <span className="text-sm text-gray-300">Campus placement prototype</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-black leading-tight mb-6">
@@ -102,8 +102,8 @@ export default function LandingPage() {
           </h1>
 
           <p className="text-lg text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-            A unified digital ecosystem for structured communication, collaborative learning,
-            and intelligent career analytics. Secure. Smart. Scalable.
+            Explore campus groups, review a sample resume and search candidate profiles.
+            Use fictional data in this prototype.
           </p>
 
           <div className="flex items-center justify-center gap-4">
@@ -144,7 +144,7 @@ export default function LandingPage() {
             Everything Your Campus <span className="text-gradient">Needs</span>
           </h2>
           <p className="text-gray-400 max-w-xl mx-auto">
-            From secure messaging to AI career coaching — one platform to rule them all.
+            See the workspace from a student, recruiter or placement officer’s perspective.
           </p>
         </motion.div>
 
@@ -182,7 +182,7 @@ export default function LandingPage() {
             Ready to Transform Your Campus?
           </h2>
           <p className="text-gray-400 mb-8">
-            Join the next generation of campus communication. Secure, intelligent, and built for you.
+            Create a demo account to explore the dashboard.
           </p>
           <Link href="/register" className="btn-primary text-base px-10 py-3 inline-flex items-center gap-2">
             Get Started Now <ArrowRight size={18} />
@@ -192,7 +192,7 @@ export default function LandingPage() {
 
       {/* Footer */}
       <footer className="relative z-10 text-center py-8 text-sm text-gray-600">
-        <p>© 2026 Qwack. Built with 🔒 E2E Encryption & 🧠 AI Intelligence.</p>
+        <p>© 2026 Qwack. Campus placement demo.</p>
       </footer>
     </div>
   );

@@ -21,6 +21,7 @@ export default function CareerAIPage() {
   const [resumeText, setResumeText] = useState('');
   const [targetRole, setTargetRole] = useState('');
   const [analyzing, setAnalyzing] = useState(false);
+  const [showingExample, setShowingExample] = useState(false);
   const [result, setResult] = useState<AnalysisResult | null>(null);
 
   // Demo result for display
@@ -41,6 +42,7 @@ export default function CareerAIPage() {
 
   const handleAnalyze = async () => {
     setAnalyzing(true);
+    setShowingExample(false);
     // Try real API, fall back to demo
     try {
       const res = await fetch('/api/ai/resume-score', {
@@ -52,9 +54,11 @@ export default function CareerAIPage() {
         const data = await res.json();
         setResult(data.analysis);
       } else {
+        setShowingExample(true);
         setResult(demoResult);
       }
     } catch {
+      setShowingExample(true);
       setResult(demoResult);
     }
     setAnalyzing(false);
@@ -79,6 +83,11 @@ export default function CareerAIPage() {
         <p className="text-gray-400 mt-1">Upload your resume for AI-powered analysis, readiness scoring, and personalized career roadmap.</p>
       </motion.div>
 
+      {displayResult && showingExample && (
+        <p role="status" className="mb-4 text-amber-300">
+          Sample report. The service could not score your resume. These results use fictional data.
+        </p>
+      )}
       {!displayResult ? (
         /* Upload Section */
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}
